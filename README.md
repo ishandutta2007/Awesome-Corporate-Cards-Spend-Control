@@ -1,6 +1,6 @@
 # Awesome-Corporate-Cards-Spend-Control
 
-# Top Corporate Cards & Spend Control Ecosystem
+## Top Corporate Cards & Spend Control Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Card Issuance, Policy Enforcement & Self-Hosted Spend Guardrails*  
