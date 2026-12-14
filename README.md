@@ -1,83 +1,116 @@
-# Awesome-Corporate-Cards-Spend-Control
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Corporate Cards and Spend Control Banner" width="100%" />
+</p>
 
-## Top Corporate Cards & Spend Control Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Cards-Spend-Control/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Corporate-Cards-Spend-Control?style=flat-square&color=yellow" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Cards-Spend-Control/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Card Issuance, Policy Enforcement & Self-Hosted Spend Guardrails*  
-**Last updated: March 2026**
+# 💳 Awesome Corporate Cards & Spend Control
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Corporate Cards & Spend Control**. These tools help organizations issue cards, enforce spending policies, and automate expense reconciliation—covering everything from all-in-one commercial platforms with free tiers to open-source gateways that put guardrails around AI agent spending.
+> **Curated List of Corporate Card Platforms, Spend Management SaaS & Open-Source Spend Guardrails**  
+> *Focused on Card Issuance, Policy Enforcement, Automated Expense Reconciliation & Self-Hosted Financial Controls*  
+> **Last updated: December 2026**
 
-**Examples** include Ramp, Brex, Mercury, Stripe Issuing, and agent-bouncer (the category leaders).
-
-**Open-source emphasis**: This section highlights every major active project for self-hosted spend control, open-source policy enforcement, and community-driven financial guardrails—ideal for teams seeking data sovereignty, avoiding per-user SaaS fees, and maintaining full control over approval logic and audit trails. The open-source landscape is genuinely functional but bifurcated: **agent-bouncer** provides tamper-evident policy enforcement for AI agent spending , **spendcoder** turns card exports into GL-coded transactions with audit trails , and **tally** offers a local-first CLI for categorizing and visualizing spending .
-
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
-
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
-
-## SaaS/Hosted Platforms
-
-- **[Ramp](https://ramp.com/)**  
-  **The controller stack: spend control, close automation, and the deepest ERP coverage.** **Free: $0/user/month** with unlimited cards, expense policy enforcement, auto-receipt collection, and QuickBooks/Xero integrations . **Plus: $15/user/month** adds AI-driven expense reviews, NetSuite/Sage Intacct integrations, multi-entity support, and batch payments . **Eligibility**: U.S.-registered business with at least **$25,000 in a linked U.S. business bank account**; corporate-liability charge card with no personal guarantee . Best for finance teams wanting the most automated close workflow and ERP sync.
-
-- **[Brex](https://www.brex.com/)**  
-  **The consolidation play: cards, cash, bill pay, and travel on one platform.** **Essentials: $0/user/month** with global card acceptance, one local card program, and AI-powered custom rules . **Premium: $12/user/month** adds multiple expense policies, dynamic approval chains, and multi-entity support . **Eligibility**: U.S. EIN, U.S. incorporation and operations; funding and revenue requirements vary by payment terms . **Capital One completed its acquisition of Brex on April 7, 2026**, so roadmap risk is part of the decision . Best for global teams wanting high limits and startup-friendly underwriting.
-
-- **[Mercury](https://mercury.com/)**  
-  **Banking-first: cards and bank accounts in one platform.** **Mercury IO** combines unlimited **1.5% cashback** with employee cards, merchant restrictions, spending limits, receipt policies, and accounting integrations . **No personal guarantee**; eligibility based on Mercury financials, with **$15,000 balance unlocking 30-day repayment terms and higher limits** . **Trade-off**: spending controls are more basic than Ramp or Brex; best if your primary goal is cards tied to your banking . Best for early-stage startups wanting simplicity and consolidated banking.
-
-- **[Stripe Corporate Card](https://stripe.com/issuing)**  
-  **Free corporate card exclusively for Stripe customers.** **No annual fees, no setup fees, no foreign transaction fees, no late fees**. **Unlimited 1.5% cash back** on all purchases. **Zero cost for employee and virtual cards** via Stripe Issuing. Customizable spending limits, merchant category controls, and real-time visibility. **Charge card only**—must pay balance in full monthly; Stripe auto-debits your bank account. Best for existing Stripe customers wanting a free card integrated into their payment stack.
-
-- **[Rippling Corporate Cards](https://www.rippling.com/)**  
-  **Cards integrated into a unified HR, IT, and Finance platform.** Starting at **$8 per user/month** for the core platform. Rippling combines corporate cards with payroll, devices, and app management—managing employee spending alongside HR operations. Best for companies already using Rippling for HR who want spending controls without a separate vendor.
-
-- **[Navan](https://navan.com/)**  
-  **All-in-one travel and expense platform with corporate cards.** Combines corporate cards with travel booking, expense automation, and spend management. Positioned for companies wanting to consolidate travel and expense under a single platform.
-
-## Open-Source GitHub Projects
-
-- **[agent-bouncer](https://pypi.org/project/agent-bouncer/)**  
-  **The most security-focused open-source spend control gateway for AI agents.** **Policy enforcement point** that sits between an agent and any payment rail, blocks transactions violating a declarative policy, and writes a **tamper-evident, signed audit log** of every decision . **Never custodies funds**—emits a signed authorization; something else settles the payment . **Mandatory per-transaction cap**—there is no unlimited rule set . **Denylist always wins**; missing allowlist is not a constraint; **currency mismatch is denied** . **Approval thresholds** with role-based approvers (`finance`) . **Time windows** (days, hours, timezone) . **CONNECT tunnels denied by default**—inside a TLS tunnel it sees only a hostname, no amount or intent . **Best for teams deploying AI agents** that need enforceable spending limits and audit trails before letting agents transact autonomously.
-
-- **[spendcoder](https://github.com/ansh-shah/spendcoder)**  
-  **The most audit-focused open-source tool for coding corporate card exports.** **MIT licensed**, Python CLI . **Turns a corporate-card export into GL-coded transactions** using your categories, rule matrix, and vendor overrides . **Code handles arithmetic and eligibility**; small bounded questions (category, which matching rule, review flags) go to a decision model . **Every row gets an audit trail**; uncertain rows go to a review queue . **Built around Airbase exports**—other exports need column mapping . **Mock backend runs offline**; live runs contact OpenRouter and incur charges . **Best for finance teams wanting month-end card coding acceleration** with auditability—not a card issuer, but a reconciliation layer.
-
-- **[tally](https://github.com/davidfowl/tally)**  
-  **The most developer-friendly local-first CLI for spending analysis.** **Custom tags for merchants** (`business|reimbursable`, `entertainment|recurring`) with CLI filtering (`tally explain --tags business`) and UI clickable badges . **Interactive charts**: monthly spending trend (bar), category breakdown (pie), category trends (stacked area) . **Developer mode** with separate CSS/JS output for customization without regenerating reports . **Simplified setup** (`tally init` creates `./tally` directory); **removed built-in merchant rules**—you control all categorization . **Cross-platform install** (Linux/macOS script, Windows PowerShell) . **Best for developers and technical users** wanting a lightweight, local spending analysis tool they can customize and extend .
-
-- **[Quarter](https://github.com/quarterso/quarter)**  
-  **Pre-release open-source spend control gateway for AI agents.** **Holds worst-case cost of a call**, checks against caps, forwards with the agent's own vendor key (never stored), records real cost per agent/task/customer, and gives finance a dashboard, approvals, and a month-end journal . **Spending caps** with configurable limits (default $100/month) . **Human approvals** for over-cap or payee-rule matches . **Tamper-evident ledger**. **Shadow mode** logs `would_hold` rows without blocking . **Critical caveat**: without agent keys, the gateway refuses to listen beyond localhost . **Best for teams wanting a self-hosted spend gateway** with a path to production—but validate pre-release stability first.
-
-### Additional Strong Open-Source Options
-
-- **cost-control-plane** — **Unified budget management and policy evaluation service** for query-time costs (Cost Coach) and infrastructure costs (Cost Enforcer) . **Multi-dimensional budgets** (query, infrastructure, aggregated) with real-time checks, spend tracking, and configurable enforcement actions (alert, throttle, block) . **Prometheus metrics** for budget utilization and policy evaluations . **Best for platform teams** wanting a policy engine for infrastructure spend—not a corporate card tool, but a reference for budget enforcement architecture .
-- **12Bucks** — **Django-based finance app for freelancers and small businesses** with income/expense tracking, receipt uploads, and PDF export . **MIT licensed** . **Best for solo operators** needing basic expense tracking without corporate card features .
-- **ExpenseTrace** — **Privacy-focused expense tracking** with local SQLite storage, CSV/JSON import, and regex-based auto-categorization . **MIT licensed**, Go . **Best for individuals** wanting local-first expense management without bank connections .
-
-**Frameworks for building custom systems**: Choose **agent-bouncer** for enforceable AI agent spending guardrails with tamper-evident audit logs , **spendcoder** for GL-coding card exports with a review queue , and **tally** for local spending analysis. For infrastructure budget enforcement, **cost-control-plane** provides a policy evaluation architecture.
-
-## How to Contribute
-
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
-
-Star the repo if you find it useful!
-
-## Disclaimer
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-- Corporate card and spend control platforms handle payment credentials, employee PII, and financial transactions; enforce PCI DSS compliance, least-privilege card controls, and **never store raw card numbers**—agent-bouncer explicitly refuses to custody funds .
-- **The corporate card itself cannot be open-sourced.** Issuing cards requires banking partnerships and regulatory compliance—Stripe Issuing, Brex, and Ramp provide the rails. **Open-source projects handle the layers around the card**: AI agent spending guardrails (agent-bouncer, Quarter), GL coding and reconciliation (spendcoder), and local spending analysis (tally). **Pricing varies significantly**: Ramp Free is $0/user with unlimited cards but requires **$25K in a linked U.S. bank account** , Brex Essentials is $0 with U.S. incorporation requirements , and Mercury IO requires **$15K balance** for 30-day terms . **Capital One acquired Brex in April 2026**—roadmap risk is real . **Quarter is pre-release**—validate stability before production . **Validate whether you need a managed card platform (Ramp, Brex, Mercury) or open-source spend layers (agent-bouncer, spendcoder)** before committing.
+This repository is a comprehensive, SEO-friendly directory of **corporate card platforms**, **business spend management (BSM) SaaS**, and **open-source spend control projects**. Whether you are a startup issuing virtual cards, a finance team automating ERP close workflows, or an engineering team building **AI agent spending guardrails**, this list helps you compare commercial platforms and self-hosted alternatives.
 
 ---
 
-**Made for finance teams, operations leaders, and developers building spend control infrastructure.**  
-Let's make corporate cards and spend control more open, auditable, and agent-safe.
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [🏢 SaaS & Hosted Corporate Card Platforms](#-saas--hosted-corporate-card-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
+
+---
+
+## 📊 Sector Overview & Market Dynamics
+
+The global **corporate credit card and spend management market** is valued at approximately **$38.6B–$43B** (with the broader Business Spend Management software market reaching **~$25.4B in 2026** at an ~11% CAGR). The sector exhibits a clear duality: **highly concentrated** at the enterprise banking layer (dominated by legacy institutions like JPMorgan Chase, Citi, and Amex), yet **intensely fragmented and competitive** in the modern fintech/SaaS spend-control layer where startups and mid-market platforms compete on automation, ERP integrations, and AI-driven policy enforcement.
+
+---
+
+## 🏢 SaaS & Hosted Corporate Card Platforms
+
+*Sorted by company scale (Valuation / Annual Revenue, descending).*
+
+| Platform | Description & Best For | Pricing (Starting Paid Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Stripe Corporate Card](https://stripe.com/issuing)** | Developer-first corporate & virtual cards via Stripe Issuing with 1.5% cashback, merchant category controls, and real-time visibility. Best for existing Stripe customers. | **$0/month** base; **$0.10 per virtual card** & **$3 per physical card** (pay-as-you-go issuing) | **Free forever** core card program ($0 annual, setup, FX, or late fees; requires active Stripe account) | **~$6.8B** annual revenue (>$70B+ valuation) |
+| **[Ramp](https://ramp.com/)** | Controller stack with spend control, close automation, and deep ERP coverage (QuickBooks, Xero, NetSuite). Best for finance teams automating month-end close. | **Ramp Plus: $15/user/month** (adds AI expense reviews, multi-entity, NetSuite/Sage Intacct sync) | **Free forever** core tier ($0/user/mo; unlimited cards, basic policies; requires **$25,000** in a linked U.S. bank account) | **$60B** valuation (~$2B ARR) |
+| **[Rippling Corporate Cards](https://www.rippling.com/)** | Corporate cards unified with HR, IT, payroll, and device management. Best for companies already using Rippling for workforce operations. | **$8/user/month** base platform + modular Spend Management add-on | **No free forever tier**; eligible venture-backed startups can get **up to 6 months free** via startup promo | **$16.8B** valuation (~$1B ARR) |
+| **[Mercury](https://mercury.com/)** | Banking-first platform combining business checking with Mercury IO corporate cards (1.5% cashback) and spend limits. Best for early-stage startups. | **$35/month** (Mercury Plus) to **$350/month** (Mercury Pro) for advanced automation | **Free forever** standard banking & IO cards ($0/month; **$15,000** balance unlocks 30-day repayment terms) | **$5.2B** valuation (~$1B ARR) |
+| **[Brex](https://www.brex.com/)** | Global corporate cards, cash, bill pay, and travel in one platform. Acquired by Capital One in April 2026. Best for global teams needing high limits. | **Brex Premium: $12/user/month** (multi-entity, dynamic approval chains) | **Free forever** Essentials tier ($0/user/mo; global card acceptance, 1 local program; requires U.S. EIN) | **$5.15B** acquisition valuation (~$700M ARR) |
+| **[Navan](https://navan.com/)** | All-in-one corporate travel booking, expense automation, and corporate cards. Best for companies consolidating T&E under one platform. | **$15/active expensing user/month** after free allowance | **Free forever** for up to **5 active monthly expensing users** ($0 travel booking platform fee under Navan Business) | **~$960M+** annual revenue outlook |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+*Sorted by GitHub star count (descending).*
+
+- **[ezBookkeeping](https://github.com/mayswind/ezbookkeeping)** [![GitHub stars](https://img.shields.io/github/stars/mayswind/ezbookkeeping?style=social&color=white)](https://github.com/mayswind/ezbookkeeping/stargazers)  
+  Lightweight, self-hosted personal and small-team bookkeeping app written in Go and Vue with multi-account support, transaction tracking, and budgeting.
+
+- **[Securo](https://github.com/securo-finance/securo)** [![GitHub stars](https://img.shields.io/github/stars/securo-finance/securo?style=social&color=white)](https://github.com/securo-finance/securo/stargazers)  
+  Privacy-first, self-hosted financial manager built in Python for tracking expenses, accounts, and spending analytics without third-party data sharing.
+
+- **[tally](https://github.com/davidfowl/tally)** [![GitHub stars](https://img.shields.io/github/stars/davidfowl/tally?style=social&color=white)](https://github.com/davidfowl/tally/stargazers)  
+  Developer-friendly, local-first CLI for spending analysis with custom merchant tags, interactive charts, and cross-platform installation.
+
+- **[spendcoder](https://github.com/ansh-shah/spendcoder)** [![GitHub stars](https://img.shields.io/github/stars/ansh-shah/spendcoder?style=social&color=white)](https://github.com/ansh-shah/spendcoder/stargazers)  
+  MIT-licensed Python CLI that turns corporate card exports (built around Airbase) into GL-coded transactions with row-level audit trails and review queues.
+
+- **[Quarter](https://github.com/quarterso/quarter)** [![GitHub stars](https://img.shields.io/github/stars/quarterso/quarter?style=social&color=white)](https://github.com/quarterso/quarter/stargazers)  
+  Pre-release open-source spend control gateway for AI agents featuring worst-case cost holds, monthly spending caps, human approvals, and a tamper-evident ledger.
+
+### 🧩 Additional Open-Source & Package Options
+- **[agent-bouncer](https://pypi.org/project/agent-bouncer/)** *(PyPI)* — Security-focused spend control gateway for AI agents with declarative policies, mandatory per-transaction caps, and signed tamper-evident audit logs.
+- **cost-control-plane** — Unified budget management and policy evaluation service for query-time and infrastructure costs with Prometheus metrics.
+- **12Bucks** — MIT-licensed Django finance app for freelancers and small businesses with receipt uploads and PDF export.
+- **ExpenseTrace** — Privacy-focused Go expense tracker with local SQLite storage and regex-based auto-categorization.
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! 🎉
+1. Fork the repository.
+2. Add or update entries in `README.md` (follow the existing table/list format).
+3. Include: **name**, **link**, **1–2 sentence description**, and **pricing/free-tier details** (for SaaS) or **GitHub star badge** (for open-source).
+4. Submit a Pull Request with a brief explanation.
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not financial or legal advice.
+- Corporate card and spend control platforms handle payment credentials and financial transactions; always enforce PCI DSS compliance, least-privilege card controls, and never store raw card numbers.
+- **The corporate card itself cannot be open-sourced**—issuing cards requires banking partnerships and regulatory compliance. Open-source projects handle the layers around the card (AI agent guardrails, GL coding, and local spending analysis).
+
+---
+
+## 📈 Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Corporate-Cards-Spend-Control&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Corporate-Cards-Spend-Control&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for visiting **Awesome Corporate Cards & Spend Control**! 🙏  
+If you found this resource helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with your finance, operations, or engineering team
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+---
+
+**Made for finance teams, operations leaders, and developers building spend control infrastructure.** 🚀
