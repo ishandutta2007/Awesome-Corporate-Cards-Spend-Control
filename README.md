@@ -54,7 +54,7 @@ The global **corporate credit card and spend management market** is valued at ap
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars_Count (descending).*
+*Sorted by GitHub_Stars_Count (descending).*
 
 - **[ezBookkeeping](https://github.com/mayswind/ezbookkeeping)** [![GitHub_Stars](https://img.shields.io/github/stars/mayswind/ezbookkeeping?style=social&color=white)](https://github.com/mayswind/ezbookkeeping/stargazers)  
   Lightweight, self-hosted personal and small-team bookkeeping app written in Go and Vue with multi-account support, transaction tracking, and budgeting.
@@ -84,7 +84,7 @@ The global **corporate credit card and spend management market** is valued at ap
 Contributions are welcome! 🎉
 1. Fork the repository.
 2. Add or update entries in `README.md` (follow the existing table/list format).
-3. Include: **name**, **link**, **1–2 sentence description**, and **pricing/free-tier details** (for SaaS) or **GitHub Stars_Badge** (for open-source).
+3. Include: **name**, **link**, **1–2 sentence description**, and **pricing/free-tier details** (for SaaS) or **GitHub_Stars_Badge** (for open-source).
 4. Submit a Pull Request with a brief explanation.
 
 ---
@@ -114,3 +114,12 @@ If you found this resource helpful, please consider:
 ---
 
 **Made for finance teams, operations leaders, and developers building spend control infrastructure.** 🚀
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Corporate-Cards-Spend-Control&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Corporate-Cards-Spend-Control_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Corporate-Cards-Spend-Control_growth.svg">
+  </picture>
+</a>
